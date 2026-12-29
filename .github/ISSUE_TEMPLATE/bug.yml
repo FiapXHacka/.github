@@ -31,6 +31,7 @@ body:
       options:
         - Local (docker compose)
         - AWS (EKS)
+        - Site publicado (GitHub Pages)
         - CI
     validations:
       required: true
