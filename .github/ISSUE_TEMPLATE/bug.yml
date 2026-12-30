@@ -1,0 +1,42 @@
+name: Bug
+description: Algo não funciona como deveria
+labels: ["bug"]
+body:
+  - type: textarea
+    id: comportamento
+    attributes:
+      label: O que aconteceu
+      description: O comportamento observado, com mensagens de erro ou logs (sem senhas nem tokens).
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que era esperado
+    validations:
+      required: true
+  - type: textarea
+    id: reproduzir
+    attributes:
+      label: Como reproduzir
+      description: Passos, request ou cenário do E2E que mostra o problema.
+      value: |
+        1. 
+    validations:
+      required: true
+  - type: dropdown
+    id: ambiente
+    attributes:
+      label: Ambiente
+      options:
+        - Local (docker compose)
+        - AWS (EKS)
+        - Site publicado (GitHub Pages)
+        - CI
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Commit ou imagem
+      description: SHA ou tag da imagem, se souber.

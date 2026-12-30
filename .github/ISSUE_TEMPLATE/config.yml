@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Arquitetura e decisões (ADRs)
+    url: https://github.com/FiapXHacka/fiapx/tree/main/docs
+    about: Leia a documentação da plataforma antes de abrir uma decisão nova.
